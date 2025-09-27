@@ -1,0 +1,142 @@
+
+
+body{
+    background-image: url(../images/about_background.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.content{
+    display: flex;
+    flex-direction: row;
+}
+
+.header{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+}
+
+.header a img{
+    width: 30px;
+    padding-top: 30px;
+}
+
+.header a img:hover{
+    transform: scale(1.1);
+    transition: 0.3;
+}
+
+.header a img:active{
+    transform: scale(1.0);
+    transition: 0.3s;
+}
+
+.header p{
+    font-size: 4rem;
+    margin-left: 70px;
+    margin-top: 25px;
+    font-family: 'Times New Roman';
+    color: #05066D;
+}
+
+.left-div{
+    width: 100%;
+    margin-top: 15%;
+    max-width: 35%;
+    
+}
+
+.right-div{
+    width: 100%;
+    
+}
+
+.rt-div{
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+}
+
+.rt-div div{
+    max-width: 70%;
+}
+
+.reminder p {
+    background-color: #05066D;
+    color: white;
+    font-family: 'Lucida Sans';
+    padding-left: 20px;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.about-us p{
+    background-color: #05066D;
+    color: white;
+    font-family: 'Lucida Sans';
+    padding-left: 20px;
+    font-size: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+}
+
+.about-us{
+    margin-left: 25%;
+}
+
+.left-content, .right-content{
+    padding-left: 25px;
+    padding-right: 25px;
+    text-align: center;
+    font-size: 20px;
+    color: #05066D;
+}
+
+
+.rb-div{
+    
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    width: 100%;
+    
+    margin-top: 3%;
+}
+
+.gif img{
+    max-width: 14.5rem;
+}
+
+.btn-direct{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 10%;
+    width: 100%;
+}
+
+.btn-direct p{
+    font-family: "Kanit", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  color: #05066D;
+}
+
+.btn_top, .btn_bot{
+    display: flex;
+    flex-direction: row;
+    gap: 9%;
+}
+
+.btn_top img, .btn_bot img{
+    max-width: 80px;
+    border-radius: 40px;
+}
+
+.btn_bot{
+    margin-top: 5%;
+}

@@ -1,0 +1,128 @@
+.all{
+    padding-left: 40px;
+    padding-right: 40px;
+    padding-top: 7%;
+    
+}
+
+.content{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left:80px;
+    gap: 20px;
+    position: absolute;
+    z-index: 1;
+    margin-top: 50PX;
+}
+
+.graphic1 img{
+    width: 58rem;
+}
+
+.txt{
+    color: white;
+}
+
+.txt h1{
+    font-size: 50px;
+}
+.txt p{
+    font-size: 17px;
+
+}
+
+.input{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 95%;
+    justify-content: center;
+    background: white;
+    z-index: 1;
+    position: fixed;
+    bottom: 30px;
+    padding: 10px;
+    background-color: #E3EBF2;
+}
+
+.top{
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    justify-content: left;
+}
+
+.bottom{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.icon img{
+    max-width: 75px;
+    margin: 10px;
+}
+
+.search{
+    width: 100%;
+    padding-left: 20px;
+}
+
+
+.word{
+    font-size: 30px;
+    font-weight: bold;
+    margin: 0px;
+    padding-top: 20px;
+}
+
+.search input{
+    width: 100%;
+    max-width: 90%;
+    height: 35px;
+    border-radius: 40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background-color: #C6D2DD;
+}
+
+.nav-button button{
+    background-color: #7DA8CF;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border: none;
+    border-radius: 40px;
+}
+
+.tag-item p{
+    font-size: 13px;
+    background-color: #C6D2DD;
+    display: inline-block;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 40px;
+    color: gray;
+}
+
+.remove{
+    border-radius: 50%;
+    border: solid rgb(116, 116, 116) .5px;
+    background: none;
+    color: gray;
+}
+
+#back {
+    display: none; /* Hide the back button by default */
+}
+
+.dropdown {
+    display: none;
+}

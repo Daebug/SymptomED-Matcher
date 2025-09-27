@@ -1,0 +1,63 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Symptom Checker</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{% static 'css/form.css' %}">
+    <link rel="stylesheet" href="{% static 'css/header.css'%}">
+
+</head>
+<body>
+    <div class="header">
+        <div href="#default" class="logo">
+            <img src=" {% static 'images/logo.png' %}" alt="">
+        </div>
+        <div class="header-right">
+            <a href="{% url 'symptomedmatcher:symptom_checker'%}">Home</a>
+            <a href="{% url 'symptomedmatcher:about' %}">About</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+    </div>
+    <div class="all">
+        <div class="content">
+            <div id="errorSection">
+                {% if error_message %}
+                    <p class="error-message">{{ error_message }}</p>
+                {% endif %}
+            </div>
+            
+            
+            <div class="formSection" id="formSection">
+                <form id="symptomForm" method="POST">
+                    {% csrf_token %}
+                    <label class="label2" for="symptoms">Enter Symptoms (comma-separated):</label><br>
+                    <input placeholder="Eg: Headache, Muscle Pain" class="text2" type="text" id="symptoms" name="symptoms"><br>
+                    <input class="submit" type="submit" value="Submit">
+                </form>
+            </div>
+
+        </div>
+            
+            <div id="resultSection">
+                {% if results %}
+                    <h1>Results</h1>
+                    {% for result in results %}
+                    <div class="content1">
+                        <div class="res_contaner">
+                            <h2>Possible disease: {{ result.disease }}</h2>
+                            <p>Treatment: {{ result.treatment }}</p>
+                            <p>Medicine: {{ result.medicine }}</p>
+                            <p>Home Remedies: {{ result.home_remedies }}</p>
+                        </div>
+                    </div>
+                    {% endfor %}
+                {% endif %}
+            </div>
+        
+    </div>
+        
+   
+</body>
+</html>
